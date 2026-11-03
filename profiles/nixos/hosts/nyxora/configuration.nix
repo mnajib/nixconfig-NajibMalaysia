@@ -228,6 +228,7 @@ in
     ##./services/ai.nix
     ##./services/ai-nvidia.nix
     #./services/ai-radeon.nix
+    ./services/ai-radeon-lmstudio.nix
 
     #./tenda-usb-wifi-dongle.nix
 
