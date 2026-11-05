@@ -3,7 +3,9 @@
   environment.systemPackages = with pkgs; [
     # Modern browsers
     firefox qutebrowser
-    brave google-chrome chromium
+    #brave                              # error: brave has been removed from nixpkgs, as there were no committers among its maintainers to unblock security issues
+    google-chrome
+    #chromium
     luakit
 
     # Text browsers

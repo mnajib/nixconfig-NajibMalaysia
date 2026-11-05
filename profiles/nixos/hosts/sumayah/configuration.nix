@@ -39,9 +39,15 @@ in
     #(fromCommon "configuration.MIN.nix")
     #(fromCommon "locale.nix")
     #(fromCommon "session.nix")
+    (fromCommon "audio-pipewire.nix")
+
+    #./text-based-login-manager.nix
+    #./greetd-regreet-login-manager.nix
+    ./sddm-login-manager.nix
 
     (fromCommon "console-keyboard-dvorak.nix")
     (fromCommon "keyboard-with-msa.nix")
+
     #(fromCommon "users-a-wheel.nix")
     (fromCommon "users-naqib-wheel.nix")
     (fromCommon "users-najib.nix")
@@ -118,11 +124,20 @@ in
   # Enable the X11 windowing system.
   services.xserver.enable = true;
 
-  # Enable the GNOME Desktop Environment.
-  #services.xserver.displayManager.gdm.enable = true;
-  services.xserver.displayManager.lightdm.enable = true;
-  #services.xserver.desktopManager.gnome.enable = true;
   services.displayManager.defaultSession = "none+xmonad";
+
+  # ly is an ncurses-like lightweight TUI display manager with a classic matrix/analog appearance and built-in desktop environment selector.
+  #services.displayManager.ly = {
+  #  enable = true;
+  #  settings = {
+  #    animation = "doom"; # optional visual flare: "doom", "fire", or "matrix"
+  #    clear_password = true;
+  #  };
+  #};
+
+  #services.xserver.displayManager.gdm.enable = true;
+  #services.xserver.displayManager.lightdm.enable = true;
+  #services.xserver.desktopManager.gnome.enable = true;
 
   #services.flatpak.enable = true;
 
@@ -261,7 +276,7 @@ in
     pkgs.unstable.luanti # luanti #minetest
 
     firefox
-    brave
+    #brave                              # error: brave has been removed from nixpkgs, as there were no committers among its maintainers to unblock security issues
     varia
     git
 

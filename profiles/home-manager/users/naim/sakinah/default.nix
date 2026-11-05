@@ -51,7 +51,7 @@ in
     #neovim # then need to manually install(configure) lazyvim plugin from github
     #lazyvim
     #gtk-pipe-viewer # CLI youtube client
-    vscode
+    #vscode
 
     inputs.my-nvim.packages.${pkgs.system}.default
   ];

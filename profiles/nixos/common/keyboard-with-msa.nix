@@ -14,7 +14,8 @@
 
     layout = lib.mkForce "us,us,msa";
     variant = lib.mkForce "dvorak,,najib";
-    options = "grp:shift_caps_toggle";
+    #options = "grp:shift_caps_toggle";
+    options = "grp:alt_shift_toggle"; # Press Alt+Shift to toggle layout
     extraLayouts = {
       msa = {
         description = "Arabic-Jawi Najib";

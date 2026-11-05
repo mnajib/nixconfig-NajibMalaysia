@@ -173,7 +173,7 @@ in
     fluxbox                             # need fbsetroot to set desktop background color
 
     #clang
-    vscode
+    #vscode
     bluefish
     #pragtical
     cudatext #cudatext-gtk

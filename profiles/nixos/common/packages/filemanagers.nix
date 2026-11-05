@@ -23,14 +23,14 @@
     sxiv
     feh
 
-    #clipgrab # use/require qtwebengine
+    #clipgrab           # use/require qtwebengine
 
     koreader
-    #alexandria # marked as broken
+    #alexandria         # marked as broken
 
     foliate
-    #bookworm # marked as broken
-    koodo-reader
+    #bookworm           # marked as broken
+    #koodo-reader       # error: Refusing to evaluate package 'electron-41.10.7' in /nix/store/qgasap7240pgchvqsm7wy3cywn96p1zj-source/pkgs/development/tools/electron/binary/generic.nix:50 because it is marked as insecure
     hakuneko
   ];
 }

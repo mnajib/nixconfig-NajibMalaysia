@@ -18,7 +18,7 @@
     #enlightenment.ecrire
     #gnome-text-editor
 
-    vscode
+    #vscode
     code-cursor
     zed-editor
 

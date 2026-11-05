@@ -167,7 +167,7 @@ in
     ed  # an implemintation of the standard unix editor
     sakura # a terminal emulator based on GTK and VTE
 
-    vscode
+    #vscode
     #vscode-with-extensions
     #emacs
 

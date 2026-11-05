@@ -36,4 +36,24 @@ nh os build . -H sakinah --target-host a@192.168.0.195 -- --override-input my-nv
   QEMU_NET_OPTS="hostfwd=tcp::2222-:22" ./result/bin/run-parang-vm
 
 
-
+#
+# nix-instantiate:
+#
+# nix-instantiate is a low-level Nix command-line utility. It
+# evaluates high-level Nix expressions (.nix files or flake references) and
+# compiles them down into low-level evaluation graphs (called .drv or derivation
+# files) without actually building or downloading any software. Think of it as
+# a tool that stops right after parsing and evaluating your code, leaving you
+# with the raw blueprint of what Nix plans to build.
+#
+#
+# Usage example;
+#
+#   to trace the exact origin of electron-41.10.7 inside your
+#   repository (.), run the following command in your flake root:
+#
+#     #nix-instantiate .#nixosConfigurations.sumayah.config.system.build.toplevel --show-trace 2>&1 | less
+#     nix build .#nixosConfigurations.sumayah.config.system.build.toplevel --no-link --show-trace
+#
+#   Look for the lines immediately preceding the Refusing to evaluate package 'electron-41.10.7' error. It will show paths pointing to specific .nix files in your configuration (e.g., inside your home-manager profiles or system modules) where the referencing application is declared.
+#

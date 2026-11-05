@@ -27,9 +27,20 @@
     pulsemixer
     easyeffects
     pamixer
+
+    alsa-utils
+    alsa-ucm-conf
   ];
 
   networking.firewall = {
     allowedTCPPorts = [ 4656 ];
   };
+
+  # Ensure concurrent users belong to the audio group for hardware device access (/dev/snd/*)
+  users.users.najib.extraGroups = [ "audio" ];
+  users.users.julia.extraGroups = [ "audio" ];
+  users.users.naqib.extraGroups = [ "audio" ];
+  users.users.nurnasuha.extraGroups = [ "audio" ];
+  users.users.naim.extraGroups = [ "audio" ];
+
 }
