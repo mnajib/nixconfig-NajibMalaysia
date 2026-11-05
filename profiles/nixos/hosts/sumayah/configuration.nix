@@ -62,7 +62,7 @@ in
     (fromCommon "desktops/niri")
     (fromCommon "waktusolat.nix")
     (fromCommon "deskflow.nix")
-    #(fromCommon "3D.nix")
+    (fromCommon "3D.nix")
     (fromCommon "whatsapp.nix")
   ];
 
