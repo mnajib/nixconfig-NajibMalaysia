@@ -44,6 +44,7 @@ in
     #./text-based-login-manager.nix
     #./greetd-regreet-login-manager.nix
     ./sddm-login-manager.nix
+    #./startx.nix
 
     (fromCommon "console-keyboard-dvorak.nix")
     (fromCommon "keyboard-with-msa.nix")
