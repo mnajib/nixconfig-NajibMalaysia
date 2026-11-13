@@ -57,6 +57,7 @@ in
       (fromCommon "flatpak.nix")
       (fromCommon "opengl.nix")
       (fromCommon "xdg.nix")
+      (fromCommon "waktusolat.nix")
       (fromCommon "window-managers.nix")
       #(fromCommon "desktops-xorg.nix")
       (fromCommon "desktops.nix")
@@ -211,7 +212,7 @@ in
   services.fstrim.enable = true;
   services.smartd.enable = true;
 
-  programs.adb.enable = true;
+  #programs.adb.enable = true;
 
   # Install firefox.
   #programs.firefox.enable = true;
@@ -259,7 +260,7 @@ in
     #zeroad-unwrapped
     #luanti # minetest
     firefox
-    brave
+    #brave
     varia
     git
 

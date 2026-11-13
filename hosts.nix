@@ -398,7 +398,13 @@
     laila = mkNixos "laila" {};
 
     # external USB 2.5" 256GB SSD brand SP
-    sukun = mkNixos "sukun" {};
+    sukun = mkNixos "sukun" {
+      users = [
+        "najib"
+        "naqib"
+        "naim"
+      ];
+    };
 
     # nixos on acer laptop
     parang = mkNixos "parang" {

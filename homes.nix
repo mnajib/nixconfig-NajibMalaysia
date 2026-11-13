@@ -128,6 +128,7 @@
             "naim@manggis" = mkHome "naim" "manggis" {};
             "naim@keira" = mkHome "naim" "keira" {};
             "naim@huda" = mkHome "naim" "huda" {};
+            "naim@sukun" = mkHome "naim" "sukun" {};
 
   }; # End of 'homeConfigurations = { ... };'
 }
