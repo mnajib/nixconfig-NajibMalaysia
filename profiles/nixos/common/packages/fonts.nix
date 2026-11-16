@@ -53,11 +53,51 @@
     #fontconfig.defaultFonts.sansSerif = [ "DejaVu Sans" ];
     #fontconfig.defaultFonts.monospace = [ "DejaVu Sans Mono" ]; # "jetbrains mono"
     #
-    fontconfig.defaultFonts.monospace = [
-      "Fira Mono for Powerline (Bold)"
-      "DejaVu Sans Mono"
-      "jetbrains mono"
-    ];
+
+    fontconfig.defaultFonts = {
+      serif = [ "UbuntuMono Nerd Font" ];
+      sansSerif = [ "UbuntuMono Nerd Font" ];
+      monospace = [
+        #"Fira Mono for Powerline (Bold)"
+        #"DejaVu Sans Mono"
+        #"jetbrains mono"
+
+        "UbuntuMono Nerd Font"
+      ];
+    };
+
+
+    #
+    #
+    # NOTE: Even with system defaults set, most websites load their own web fonts via CSS (@font-face).
+    #
+    # To force Firefox to use UbuntuMono Nerd Font across every page;
+    #
+    #   1. Open Firefox and navigate to about:preferences (or press Alt + E then select Settings).
+    #   2. Scroll down to Language and Appearance -> Fonts.
+    #   3. Click the Advanced... button next to the font selector.
+    #   4. Set Fonts for: to Latin (and repeat for Other Writing Systems if needed).
+    #   5. Change Proportional, Serif, Sans-serif, and Monospace all to UbuntuMono Nerd Font.
+    #   6. Uncheck the box labeled "Allow pages to choose their own fonts, instead of your selections above".
+    #   7. Click OK to save.
+    #
+    # Or, (Optional Home Manager declarative approach): If you manage Firefox via Home Manager (programs.firefox.profiles.<name>.settings),
+    # add these preferences instead of changing them in the UI:
+    #
+    #   # Example path: home/<username>/firefox.nix
+    #   {
+    #     programs.firefox.profiles.default.settings = {
+    #       "browser.display.use_document_fonts" = 0;
+    #       "font.default.x-western" = "monospace";
+    #       "font.name.monospace.x-western" = "UbuntuMono Nerd Font";
+    #       "font.name.sans-serif.x-western" = "UbuntuMono Nerd Font";
+    #       "font.name.serif.x-western" = "UbuntuMono Nerd Font";
+    #     };
+    #   }
+    #
+    #
+
+
     #
     #fontconfig.defaultFonts = {
     #  # --- Prioritize bitmap/monospace fonts ---
@@ -83,6 +123,8 @@
       inconsolata                       # monospaced
 
       #ubuntu_font_family                # ubuntu fonts
+      ubuntu-sans
+      ubuntu-sans-mono
       ubuntu-classic               # ubuntu fonts
 
       unifont                           # some international languages
@@ -148,6 +190,8 @@
       nerd-fonts._0xproto
       nerd-fonts.jetbrains-mono
       nerd-fonts.ubuntu
+      nerd-fonts.ubuntu-mono
+      nerd-fonts.ubuntu-sans
       nerd-fonts.symbols-only
 
       emacs-all-the-icons-fonts
