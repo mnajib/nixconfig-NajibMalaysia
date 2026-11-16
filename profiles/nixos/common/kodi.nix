@@ -22,7 +22,7 @@
       arrow
       keymap
       future
-      svtplay
+      #svtplay
       signals
       pvr-hts
       pvr-hdhomerun
@@ -43,7 +43,7 @@
       dateutil
       websocket
       pdfreader
-      osmc-skin
+      #osmc-skin
       orftvthek
       invidious
       xbmcswift2

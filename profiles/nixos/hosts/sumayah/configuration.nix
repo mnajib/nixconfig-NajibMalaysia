@@ -71,6 +71,7 @@ in
     (fromCommon "deskflow.nix")
     (fromCommon "3D.nix")
     (fromCommon "whatsapp.nix")
+    (fromCommon "kodi.nix")
   ];
 
   # Test if the module is available
