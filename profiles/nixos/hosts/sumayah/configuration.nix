@@ -43,8 +43,8 @@ in
 
     #./text-based-login-manager.nix
     #./greetd-regreet-login-manager.nix
-    ./sddm-login-manager.nix
-    #./startx.nix
+    #./sddm-login-manager.nix
+    ./startx.nix
 
     (fromCommon "console-keyboard-dvorak.nix")
     (fromCommon "keyboard-with-msa.nix")
@@ -66,7 +66,7 @@ in
     (fromCommon "xdg.nix")
     (fromCommon "window-managers.nix")
     (fromCommon "desktops-xorg.nix")
-    (fromCommon "desktops/niri")
+    #(fromCommon "desktops/niri")
     (fromCommon "waktusolat.nix")
     (fromCommon "deskflow.nix")
     (fromCommon "3D.nix")
@@ -138,7 +138,7 @@ in
   #};
 
   #services.xserver.displayManager.gdm.enable = true;
-  #services.xserver.displayManager.lightdm.enable = true;
+  services.xserver.displayManager.lightdm.enable = true;
   #services.xserver.desktopManager.gnome.enable = true;
 
   #services.flatpak.enable = true;
@@ -225,9 +225,9 @@ in
   #programs.adb.enable = true; # Commented on 2026-07-24 as its no longer has any effect. Just install pkgs.android-tools.
 
   # Install firefox.
-  programs.firefox.enable = true;
+  #programs.firefox.enable = true;
 
-  programs.steam.enable = true;
+  #programs.steam.enable = true;
 
   programs.thunar = {
     enable = true;

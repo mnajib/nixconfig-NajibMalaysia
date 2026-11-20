@@ -3,8 +3,9 @@
 {
   # 1. Enable the X11 windowing system core
   services.xserver.enable = true;
+  services.xserver.displayManager.startx.enable = true;
 
-  # 2. Ensure no default display manager (like sddm or lightdm) 
+  # 2. Ensure no default display manager (like sddm or lightdm)
   # automatically claims a TTY if you want pure manual startx control,
   # OR rely on your multi-instance sddm/ly setup on tty2-tty7.
   #services.displayManager.enable = lib.mkForce false;
