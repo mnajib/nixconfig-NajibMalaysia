@@ -392,6 +392,7 @@
       users = [
         "najib"
         "naqib"
+        "naim"
       ];
     };
 
