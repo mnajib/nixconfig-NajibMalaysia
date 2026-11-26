@@ -59,7 +59,8 @@
   };
 
   services.ollama = {
-    enable = false; #true;
+    enable = true;
+    #enable = false;
 
     #package = pkgs.unstable.ollama; # from overlay
     #package = pkgs.ollama-cpu;
@@ -130,7 +131,8 @@
   }; # End services.ollama
 
   services.open-webui = {
-    enable = false; #true;
+    enable = true;
+    #enable = false; #true;
   };
 
 

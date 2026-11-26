@@ -151,10 +151,10 @@ in
     #./samba-client.nix
 
     (fromCommon "console-keyboard-dvorak.nix")
-    #(fromCommon "keyboard-with-msa.nix")
+    (fromCommon "keyboard-with-msa.nix")
     #
-    ./kanata/keyboard-with-msa.nix
-    ./kanata/kanata.nix
+    #./kanata/keyboard-with-msa.nix
+    #./kanata/kanata.nix
 
     (fromCommon "keyboard-QMK-VIA.nix")
 
@@ -228,7 +228,7 @@ in
     ##./services/ai.nix
     ##./services/ai-nvidia.nix
     #./services/ai-radeon.nix
-    ./services/ai-radeon-lmstudio.nix
+    #./services/ai-radeon-lmstudio.nix
 
     #./tenda-usb-wifi-dongle.nix
 
