@@ -1792,38 +1792,6 @@
         "type": "github"
       }
     },
-    "nixpkgs-release": {
-      "locked": {
-        "lastModified": 1795701078,
-        "narHash": "sha256-eSbQvYAV5sLB8c6/T6xZiJ0XXQ2hRd29slXR1srkkPU=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "701d7abb751dfff4b13c4d108c414998e2939324",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "release-26.05",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs-release-26_05": {
-      "locked": {
-        "lastModified": 1795701078,
-        "narHash": "sha256-eSbQvYAV5sLB8c6/T6xZiJ0XXQ2hRd29slXR1srkkPU=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "701d7abb751dfff4b13c4d108c414998e2939324",
-        "type": "github"
-      },
-      "original": {
-        "owner": "nixos",
-        "ref": "release-26.05",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
     "nixpkgs-stable": {
       "locked": {
         "lastModified": 1782847189,
@@ -2241,10 +2209,8 @@
         "nixos-generators": "nixos-generators",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": [
-          "nixpkgs-release"
+          "nixpkgs-stable"
         ],
-        "nixpkgs-release": "nixpkgs-release",
-        "nixpkgs-release-26_05": "nixpkgs-release-26_05",
         "nixpkgs-stable": "nixpkgs-stable_2",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "sops-nix": "sops-nix",

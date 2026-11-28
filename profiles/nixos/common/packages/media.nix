@@ -2,7 +2,9 @@
 {
   environment.systemPackages = with pkgs; [
     # Players
-    vlc mpv smplayer
+    vlc
+    mpv
+    smplayer
 
     # Recording
     vokoscreen-ng #vokoscreen

@@ -279,6 +279,7 @@ in
     (fromCommon "bluetooth.nix")
 
     (fromCommon "packages/gis.nix")
+    (fromCommon "packages/media.nix")
   ];
 
   home-manager = let

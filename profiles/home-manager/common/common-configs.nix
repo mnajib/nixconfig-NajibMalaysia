@@ -212,7 +212,7 @@ in
 
   # home.nix
   programs.mpv = {
-    enable = false; #true;
+    enable = true;
 
     scripts = [
       pkgs.mpvScripts.sponsorblock

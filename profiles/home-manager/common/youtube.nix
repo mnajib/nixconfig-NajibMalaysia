@@ -37,7 +37,7 @@
     #tartube-yt-dlp # conflic with tartube
     #youtube-dl # insecure packages
     #youtude-dl-light
-    #yt-dlp # depend on 'rusty', but rusty package build failed
+    yt-dlp
     ytmdl
 
     #--------------------------------------------------------------------------

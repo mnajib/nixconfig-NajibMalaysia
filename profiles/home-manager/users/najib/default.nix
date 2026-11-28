@@ -23,7 +23,7 @@ in
     # You can also split up your configuration and import pieces of it here:
     # ./nvim.nix
 
-    #(fromCommon "youtube.nix")
+    (fromCommon "youtube.nix")
 
     (fromCommon "common-configs.nix")
     (fromCommon "common-packages.nix")

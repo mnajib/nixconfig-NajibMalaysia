@@ -34,12 +34,12 @@
 
     #nixpkgs.url      = "github:nixos/nixpkgs/nixos-25.05";
     #nixpkgs.url      = "github:nixos/nixpkgs/nixos-25.11";
-    #nixpkgs.follows  = "nixpkgs-stable"; # Make 'nixpkgs' point to nixpkgs-stable as default.
+    nixpkgs.follows  = "nixpkgs-stable"; # Make 'nixpkgs' point to nixpkgs-stable as default.
     #nixpkgs.follows  = "nixpkgs-unstable"; # Make 'nixpkgs' point to nixpkgs-stable as default.
     #nixpkgs.url      = "github:NixOS/nixpkgs/nixpkgs-unstable";
     #nixpkgs.url      = "github:nixos/nixpkgs/release-25.11";
     #nixpkgs.url      = "github:nixos/nixpkgs/release-26.05";
-    nixpkgs.follows   = "nixpkgs-release"; # Make 'nixpkgs' point to nixpkgs-stable as default.
+    #nixpkgs.follows   = "nixpkgs-release"; # Make 'nixpkgs' point to nixpkgs-stable as default.
 
     #nixpkgs-nixos.url       = "github:nixos/nixpkgs/nixos-25.05";
     #nixpkgs-stable.url      = "github:nixos/nixpkgs/nixos-25.05";
@@ -47,11 +47,11 @@
     #nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-25.11";
     nixpkgs-stable.url = "github:nixos/nixpkgs/nixos-26.05";
     #nixpkgs-release.url = "github:nixos/nixpkgs/release-25.11";
-    nixpkgs-release.url = "github:nixos/nixpkgs/release-26.05";
+    #nixpkgs-release.url = "github:nixos/nixpkgs/release-26.05";
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
     #nixpkgs-unstable.url    = "github:NixOS/nixpkgs/nixpkgs-unstable";
     #nixpkgs-master.url      = "github:nixos/nixpkgs/master";
-    nixpkgs-release-26_05.url = "github:nixos/nixpkgs/release-26.05";
+    #nixpkgs-release-26_05.url = "github:nixos/nixpkgs/release-26.05";
 
     #nixpkgs-nonetprob.url = "github:NixOS/nixpkgs/040d0d17f15957e4a08f14abfa3032cd96cc82fe";
     #nixpkgs.follows = "nixpkgs-nonetprob"; # Make 'nixpkgs' point to nixpkgs-stable as default.
