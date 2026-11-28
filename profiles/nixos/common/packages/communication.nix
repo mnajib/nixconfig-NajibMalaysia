@@ -2,7 +2,8 @@
 {
   environment.systemPackages = with pkgs; [
     # Messaging
-    telegram-desktop ayugram-desktop signal-desktop
+    telegram-desktop ayugram-desktop
+    #signal-desktop
     #hexchat # 'hexchat' has been removed due to being archived upstream and relying on gtk2.
     discord discord-ptb
 

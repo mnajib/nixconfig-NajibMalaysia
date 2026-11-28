@@ -21,7 +21,7 @@
     #--------------------------------------------------------------------------
     youtube-tui
     #pipe-viewer # conflic with gtk-pipe-viewer
-    ytfzf # fuzzy search find and watch youtube videos from terminal
+    #ytfzf # fuzzy search find and watch youtube videos from terminal # used rusty, but rusty build failed
 
     #--------------------------------------------------------------------------
     # GUI Downloader (without ability to launch player)
@@ -37,7 +37,7 @@
     #tartube-yt-dlp # conflic with tartube
     #youtube-dl # insecure packages
     #youtude-dl-light
-    yt-dlp
+    #yt-dlp # depend on 'rusty', but rusty package build failed
     ytmdl
 
     #--------------------------------------------------------------------------

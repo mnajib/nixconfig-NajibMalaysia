@@ -56,7 +56,7 @@ in
     fluxbox.enable = true;
     windowmaker.enable = true;
     notion.enable = true;
-    herbstluftwm.enable = true;
+    #herbstluftwm.enable = true;
     bspwm.enable = true;                # A tiling window manager based on binary space partitioning
     openbox.enable = true;
     berry.enable = true;

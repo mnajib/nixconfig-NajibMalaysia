@@ -64,7 +64,7 @@ in
     nerd-fonts.jetbrains-mono
     emacs-all-the-icons-fonts
 
-    unstable.netwatch
+    #unstable.netwatch
   ];
 
   fonts.fontconfig.enable = true;

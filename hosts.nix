@@ -191,6 +191,15 @@
 
       ];
       #pkgsInput = inputs.nixpkgs-unstable; # override
+
+      extraConfig = {
+        #allowUnfree = true;                                # 'allowUnfree' already defined in baseConfig in lib/builders.nix
+        #android_sdk.accept_license = true;
+        #nvidia.acceptLicense = true;
+        #pulseaudio = true;
+        #xsane.libusb = true;
+      };
+
     };
     #
     #           inputs.disko.nixosModules.disko
@@ -372,6 +381,13 @@
         #inputs.home-manager.nixosModules.home-manager
         #inputs.home-manager-unstable.nixosModules.home-manager
       ];
+      extraConfig = {
+        #allowUnfree = true;                                # 'allowUnfree' already defined in baseConfig in lib/builders.nix
+        #android_sdk.accept_license = true;
+        #nvidia.acceptLicense = true;
+        #pulseaudio = true;
+        xsane.libusb = true;
+      };
       #pkgsInput = inputs.nixpkgs-release; # override
       #pkgsInput = inputs.nixpkgs-unstable; # override
       #pkgsInput = inputs.nixpkgs-release-26_05; # override

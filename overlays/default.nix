@@ -113,7 +113,7 @@
 
   #proxmox-nixos = import ./proxmox-nixos.nix { inherit inputs; };
 
-  #nix-minecraft = import ./nix-minecraft.nix;
+  #nix-minecraft = import ./nix-minecraft.nix { inherit inputs; };
 
   #prismlauncher-version-fix = import ./prismlauncher.nix;
 

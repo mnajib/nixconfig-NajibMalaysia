@@ -47,10 +47,10 @@ let
       lib = pkgsInput.lib;
       baseConfig = {
         allowUnfree = true;
-        android_sdk.accept_license = true;
-        nvidia.acceptLicense = true;
-        pulseaudio = true;
-        xsane.libusb = true;
+        #android_sdk.accept_license = true;
+        #nvidia.acceptLicense = true;
+        #pulseaudio = true;
+        #xsane.libusb = true;
       };
     in
     import pkgsInput {
@@ -64,6 +64,7 @@ let
     pkgsInput ? inputs.nixpkgs,
     hmInput ? inputs.home-manager,
     extraModules ? [ ],
+    extraConfig ? { },
     copyConfig ? true,
 
     users ? [ "najib" ], # Accepts a list of users. Empty by default -- a host
@@ -147,7 +148,7 @@ let
         # to prevent assertion errors with cross-compiled board hardware modules (e.g., nixos-hardware).
       ] ++ lib.optional (system == "x86_64-linux") {        # The package lock is only added if the target architecture is explicitly x86_64-linux. For any other architecture (such as armv7l-linux for the Raspberry Pi 2), this block is skipped entirely.
         nixpkgs.pkgs = mkPkgsCommon {
-          inherit system pkgsInput;
+          inherit system pkgsInput extraConfig;
         };
       } ++ [
 
@@ -253,6 +254,7 @@ let
       pkgsInput ? inputs.nixpkgs,
       hmInput ? inputs.home-manager,
       extraModules ? [ ],
+      extraConfig ? { },
   }:
     let
       lib = pkgsInput.lib;
@@ -273,7 +275,9 @@ let
     assert assertUser;
     assert assertHost;
     hmInput.lib.homeManagerConfiguration {
-      pkgs = mkPkgsCommon { inherit system pkgsInput; };
+      pkgs = mkPkgsCommon {
+        inherit system pkgsInput extraConfig;
+      };
 
       #extraSpecialArgs = { inherit inputs outputs self; }; # Injects inputs into standalone user profile modules.
       extraSpecialArgs = commonSpecialArgs;

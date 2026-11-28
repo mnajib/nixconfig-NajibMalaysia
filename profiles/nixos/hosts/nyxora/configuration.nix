@@ -52,11 +52,53 @@ in
   };
   # =========================================================================
 
+  # Mount a dedicated 24 GiB RAM disk for Nix build sandboxes
+  fileSystems."/var/tmp/nix-build" = {
+    device = "tmpfs";
+    fsType = "tmpfs";
+    options = [
+      "mode=0755"
+      "size=24G"   # Hard cap so builds cannot exhaust all 64 GiB RAM
+      "size=32G"   #
+      "nosuid"
+      "nodev"
+    ];
+  };
+  #
+  # Note: Caveats to watch for:
+  # - Huge builds exceeding size=24G: Very large derivations (such as Chromium,
+  #   LibreOffice, or full LLVM/kernel builds with debug symbols) can exceed
+  #   24 GiB of temporary build artifacts and fail with No space left on device.
+  #   If you occasionally build huge packages, either raise size=32G or
+  #   temporarily override with --option build-dir /var/tmp on that single nix
+  #   build command.
+  # - Only final outputs hit ZFS: Once compilation succeeds inside
+  #   /var/tmp/nix-build, Nix copies only the finished derivation output into
+  #   /nix/store on MyStation, turning thousands of chaotic random writes into
+  #   one clean sequential write burst.
+
   nix = {
     #package = pkgs.nixFlakes;
 
     settings = {
-      #max-jobs = 2;
+
+      # Point nix-daemon build sandboxes to the tmpfs mount
+      build-dir = "/var/tmp/nix-build";
+
+      #
+      # NOTE:
+      #   In Nix, total build concurrency multiplies two settings:
+      #     Max Active Build Processes = max-jobs * cores
+      #
+      # *prevents simultaneous derivations from spiking RAM usage
+      # **remember that we also configure zfs_arc_max to holding 16 GiB.
+      #
+
+      max-jobs = 2; # Limit concurrent derivations writing to /nix/store
+      #max-jobs = 4;
+      cores = 8; # Allow each active derivation up to 8 compiler threads
+
+      #show-trace = true;
 
       trusted-users = [
         "root" "najib"
@@ -283,7 +325,13 @@ in
   #--------------------------------------------------------
   boot.loader = {
     systemd-boot.enable = false; # true;
-    efi.canTouchEfiVariables = true;
+
+    #
+    # XXX: temporarily set to 'false' as workaround to allow GRUB to write the EFI binary to the fallback path without touching NVRAM (efibootmgr)
+    #      Set boot.loader.efi.canTouchEfiVariables = false; alongside this if efiInstallAsRemovable = true is used, as NixOS treats them as mutually exclusive
+    #
+    efi.canTouchEfiVariables = false; # true;
+
     timeout = 10;
 
     grub = {
@@ -291,6 +339,12 @@ in
       #version = 2;
       efiSupport = true;
       zfsSupport = true;
+
+      #
+      # XXX: temporarily set to 'false' as workaround to allow GRUB to write the EFI binary to the fallback path without touching NVRAM (efibootmgr)
+      #      Set boot.loader.efi.canTouchEfiVariables = false; alongside this if efiInstallAsRemovable = true is used, as NixOS treats them as mutually exclusive
+      #
+      efiInstallAsRemovable = true;
 
       # IMPORTANT: Set this to "nodev" for UEFI mirrored installs. This
       # prevents GRUB from trying to install to an MBR.
@@ -631,6 +685,8 @@ in
     kdePackages.ktouch
     #superfile
   ];
+
+  programs.command-not-found.enable = true;
 
   #nixpkgs.config.android_sdk.accept_license = true;
 

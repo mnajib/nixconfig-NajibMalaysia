@@ -113,6 +113,10 @@ in {
   # 4. Immich Service Configuration
   services.immich = {
     enable = true;
+
+    #package = pkgs.immich;
+    package = pkgs.unstable.immich;
+
     #host = "0.0.0.0"; # Accessibility for family devices
     host = "127.0.0.1"; # Listen locally since Nginx is the public face
     #port = 2283;

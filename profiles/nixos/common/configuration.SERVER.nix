@@ -242,7 +242,7 @@
 
     #unstable.minetest
     #unstable.google-chrome
-    google-chrome
+    #google-chrome
 
     gptfdisk efibootmgr btrfs-progs btrbk #bcachefs-tools
     exfat

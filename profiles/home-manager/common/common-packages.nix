@@ -75,7 +75,8 @@
 
     # GUI Web Browser
     #firefox
-    qutebrowser yt-dlp
+    qutebrowser
+    #yt-dlp # yt-dlp depend on rusty, but rusty build failed
     #mpv
     #mpvScripts.sponsorblock
     #brave                          #unstable.brave # web browser

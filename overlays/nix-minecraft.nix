@@ -1,9 +1,9 @@
 # overlays/nix-minecraft.nix
 
-#{ inputs }:
-(
+{ inputs }:
 
 final: prev: {
+
   # Access legacyPackages instead of packages
   inherit (inputs.nix-minecraft.legacyPackages.${prev.system})
     neoforgeServers
@@ -14,10 +14,10 @@ final: prev: {
     purpurServers
     velocityServers
     minecraftServers;
-    
+
   inherit (inputs.nix-minecraft.packages.${prev.system})
     fetchPackwizModpack
     fetchModrinthModpack;
 
-#}
-)
+}
+

@@ -212,7 +212,7 @@ in
 
   # home.nix
   programs.mpv = {
-    enable = true;
+    enable = false; #true;
 
     scripts = [
       pkgs.mpvScripts.sponsorblock
@@ -234,7 +234,7 @@ in
       #---------------------------------
       # for X230
       #---------------------------------
-      ytdl-format = "bestvideo[height<=?1080][fps<=?30][vcodec^=avc1]+bestaudio/bestvideo[height<=?1080][fps<=?30][vcodec!^=av01]+bestaudio/best[height<=?1080]";
+      #ytdl-format = "bestvideo[height<=?1080][fps<=?30][vcodec^=avc1]+bestaudio/bestvideo[height<=?1080][fps<=?30][vcodec!^=av01]+bestaudio/best[height<=?1080]";
       # vaapi = ask the Intel GPU to decode. Comment out to turn off.
       hwdec = "vaapi";
     };

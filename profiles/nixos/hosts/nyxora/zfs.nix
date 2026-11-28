@@ -24,7 +24,7 @@ in
 
   boot.kernelParams = [
     "nohibernate"
-    #"zfs.zfs_arc_max=17179869184"
+    "zfs.zfs_arc_max=17179869184" # 16 x 1024^3 = 16GiB
   ];
 
   boot.initrd.availableKernelModules = [

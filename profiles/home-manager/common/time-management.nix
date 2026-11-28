@@ -13,7 +13,7 @@
     ktimetracker
 
     # TUI/CLI
-    tomato-c
+    #tomato-c
     #haskellPackages.Monadoro
     #haskellPackages.pomodoro
     pom
