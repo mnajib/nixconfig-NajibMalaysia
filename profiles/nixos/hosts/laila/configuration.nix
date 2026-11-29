@@ -267,7 +267,7 @@ in
     #steam
 
     qbittorrent
-    bottles
+    #bottles # Maybe better run it from flatpak?
     #zeroad-unwrapped
     luanti # minetest
     firefox

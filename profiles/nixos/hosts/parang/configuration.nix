@@ -302,7 +302,7 @@ in
     #steam
 
     qbittorrent
-    bottles
+    #bottles  # Maybe better run bottles from flatpak ???
     #zeroad-unwrapped
     luanti # minetest
     firefox

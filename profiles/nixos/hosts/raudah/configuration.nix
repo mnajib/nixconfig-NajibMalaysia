@@ -118,7 +118,7 @@ in
   environment.systemPackages = with pkgs; [
     #inputs.home-manager.packages.${pkgs.system}.default
     vim
-    bottles
+    #bottles # Maybe better run bottles from flatpak ???
     brave
     nano
     #harlequin

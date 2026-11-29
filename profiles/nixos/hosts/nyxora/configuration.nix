@@ -52,18 +52,20 @@ in
   };
   # =========================================================================
 
+
+  #----------------------------------------------------------------------------
   # Mount a dedicated 24 GiB RAM disk for Nix build sandboxes
-  fileSystems."/var/tmp/nix-build" = {
-    device = "tmpfs";
-    fsType = "tmpfs";
-    options = [
-      "mode=0755"
-      "size=24G"   # Hard cap so builds cannot exhaust all 64 GiB RAM
-      "size=32G"   #
-      "nosuid"
-      "nodev"
-    ];
-  };
+  #fileSystems."/var/tmp/nix-build" = {
+  #  device = "tmpfs";
+  #  fsType = "tmpfs";
+  #  options = [
+  #    "mode=0755"
+  #    "size=24G"   # Hard cap so builds cannot exhaust all 64 GiB RAM
+  #    "size=32G"   #
+  #    "nosuid"
+  #    "nodev"
+  #  ];
+  #};
   #
   # Note: Caveats to watch for:
   # - Huge builds exceeding size=24G: Very large derivations (such as Chromium,
@@ -77,13 +79,41 @@ in
   #   /nix/store on MyStation, turning thousands of chaotic random writes into
   #   one clean sequential write burst.
 
+  #
+  # sudo mkdir -p /var/tmp/nix-build
+  # sudo chmod 0755 /var/tmp/nix-build
+  # sudo mount -t tmpfs -o mode=0755,size=32G,nosuid,nodev tmpfs /var/tmp/nix-build
+  # sudo systemctl set-environment TMPDIR=/var/tmp/nix-build
+  # sudo systemctl restart nix-daemon.service
+  #
+  #systemd.tmpfiles.rules = [
+  #  "d /var/tmp/nix-build 0755 root root -"
+  #  "d /var/cache/nix-build 0755 root root -"
+  #];
+
+  # Mount a dedicated RAM disk for Nix build sandboxes under /var/cache
+  # (avoids world-writable /var/tmp parent directory checks)
+  fileSystems."/var/cache/nix-build" = {
+    device = "tmpfs";
+    fsType = "tmpfs";
+    options = [
+      "mode=0755"
+      "size=32G"
+      "nosuid"
+      "nodev"
+    ];
+  };
+  #----------------------------------------------------------------------------
+
+
   nix = {
     #package = pkgs.nixFlakes;
 
     settings = {
 
       # Point nix-daemon build sandboxes to the tmpfs mount
-      build-dir = "/var/tmp/nix-build";
+      #build-dir = "/var/tmp/nix-build";
+      build-dir = "/var/cache/nix-build";
 
       #
       # NOTE:
