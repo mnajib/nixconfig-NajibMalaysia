@@ -314,7 +314,11 @@ in
 
     (fromCommon "packages/gis.nix")
     (fromCommon "packages/media.nix")
+
+    inputs.waybar-waktusolat.nixosModules.default
   ];
+
+  services.waybar-waktusolat.enable = true;
 
   home-manager = let
     userImport = user: import (./. + "/${hmDir}/${user}/${hostName}");
