@@ -91,8 +91,12 @@ in
   #  "d /var/cache/nix-build 0755 root root -"
   #];
 
+  #
   # Mount a dedicated RAM disk for Nix build sandboxes under /var/cache
   # (avoids world-writable /var/tmp parent directory checks)
+  #
+  # nh os switch -- --option build-dir /var/cache/nix-build
+  #
   fileSystems."/var/cache/nix-build" = {
     device = "tmpfs";
     fsType = "tmpfs";
