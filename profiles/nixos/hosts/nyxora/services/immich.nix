@@ -130,7 +130,12 @@ in {
     database.enable = true;
 
     # AI/Machine Learning components
-    machine-learning.enable = true;
+    machine-learning = {
+      enable = true;
+      environment = {
+        OCL_ICD_VENDORS = "/var/empty";
+      };
+    };
 
     settings = {
       server = {
