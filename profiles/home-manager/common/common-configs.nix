@@ -434,7 +434,7 @@ in
     };
   };
 
-  programs.command-not-found.enable = true;
+  programs.command-not-found.enable = false; #true;
 
   programs.fd.enable = true; # A faster alternative to 'find'
 

@@ -38,9 +38,9 @@ in
     (fromCommon "niri-desktop")
   ];
 
-  nixpkgs.config = {
-    allowUnfree = true;
-  };
+  #nixpkgs.config = {
+  #  allowUnfree = true;
+  #};
 
   programs.repo-bootstrap.enable = true;
   programs.repo-bootstrap.basePath = "~/src";

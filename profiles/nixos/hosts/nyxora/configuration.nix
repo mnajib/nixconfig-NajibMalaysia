@@ -725,7 +725,7 @@ in
     #superfile
   ];
 
-  programs.command-not-found.enable = true;
+  programs.command-not-found.enable = false; #true;
 
   #nixpkgs.config.android_sdk.accept_license = true;
 

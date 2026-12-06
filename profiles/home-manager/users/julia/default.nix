@@ -112,7 +112,7 @@ in
   };
 
   programs.fzf.enable = true;
-  programs.command-not-found.enable = true;
+  programs.command-not-found.enable = false; #true;
   programs.htop.enable = true;
   programs.info.enable = true;
 
