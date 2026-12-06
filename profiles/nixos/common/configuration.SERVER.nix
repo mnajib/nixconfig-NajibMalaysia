@@ -90,6 +90,7 @@
     ./users-najib.nix
     ./garbage-collect.nix
     ./sqlite.nix
+    ./unixodbc.nix
 
     # Check: load in per-host config
     #./xdg.nix
@@ -212,29 +213,12 @@
   #  XDG_CACHE_HOME = "${HOME}/var/cache";
   #};
 
-  environment.unixODBCDrivers = with pkgs.unixODBCDrivers; [
-    sqlite
-    psql
-    mariadb
-    #mysql
-    msodbcsql18
-    #msodbcsql17
-    #redshift
-  ];
-
   # List packages installed in system profile. To search, run:
   # $ nix search wget
   #
   environment.systemPackages = with pkgs; [
     socat
     redis
-
-    unixODBC
-    unixODBCDrivers.sqlite
-    unixODBCDrivers.psql
-    unixODBCDrivers.mariadb
-    #unixODBCDrivers.mysql
-    unixODBCDrivers.msodbcsql18
 
     sshfs # FUSE-based filesystem that allows remote filesystems to be mounted over SSH; mount.fuse.sshfs, mount.sshfs, sshfs
 

@@ -1,13 +1,17 @@
+# profiles/nixos/common/sqlite.nix
+
 { pkgs, config, ... }:
 {
+
+  #imports = [
+  #  ./unixodbc.nix
+  #];
+
   environment.systemPackages = with pkgs; [
     sqlite
     sqlite-utils
 
     sqlite-jdbc
-
-    unixODBC
-    unixODBCDrivers.sqlite
 
     sqlitebrowser
     sqlitestudio
@@ -17,4 +21,5 @@
 
     sqitchSqlite
   ];
+
 }

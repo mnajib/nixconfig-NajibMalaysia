@@ -1,17 +1,11 @@
+# profiles/nixos/common/packages/drivers.nix
+
 { pkgs, ... }:
 {
-  environment.unixODBCDrivers = with pkgs.unixODBCDrivers; [
-    sqlite
-    psql
 
-    mariadb
-    #mysql
-
-    msodbcsql18
-    #msodbcsql17
-
-    #redshift
-  ];
+  #imports = [
+  #  ../unixodbc.nix
+  #];
 
   environment.systemPackages = with pkgs; [
     firmware-updater
@@ -22,9 +16,6 @@
     fwup
     fwupd
     fwupd-efi
-
-    unixODBC
-    #unixODBCDrivers.sqlite
 
     mesa-demos #glxinfo
   ];

@@ -15,6 +15,8 @@
     ./packages/games.nix
     ./packages/virtualization.nix
     ./packages/extras.nix
+
+    ./unixodbc.nix
   ];
 
 }
