@@ -195,8 +195,12 @@ in
   programs.git = {
     enable = true;
     #userName = "Naqib Najib";
-    userName = "Muhammad Naqib";
-    userEmail = "m.naqib.bin.m.najib@gmail.com";
+    #userName = "Muhammad Naqib";
+    #userEmail = "m.naqib.bin.m.najib@gmail.com";
+    settings = {
+      user.name = "Muhammad Naqib";
+      user.email = "m.naqib.bin.m.najib@gmail.com";
+    };
   };
 
   programs.fzf.enable = true;

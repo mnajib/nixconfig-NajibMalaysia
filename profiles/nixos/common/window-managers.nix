@@ -33,7 +33,8 @@ in
     #xorg.libXrandr
 
     #polybar
-    trayer
+    #trayer #  'trayer' has been removed as it depended on the deprecated GTK2 engine.
+    stalonetray tint2
 
     feh
     #nitrogen # 'nitrogen' has been removed as it depended on the deprecated gtk2 via gtkmm2

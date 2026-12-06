@@ -588,7 +588,10 @@
     #xkbprint
     xorg.xev
     dmenu
-    volumeicon pasystray trayer #phwmon
+    volumeicon pasystray
+    #trayer #  'trayer' has been removed as it depended on the deprecated GTK2 engine.
+    stalonetray tint2
+    #phwmon
     xlockmore xorg.xhost
     xclip
     #i3lock
@@ -669,7 +672,7 @@
 
     telegram-desktop #tdesktop
     signal-desktop
-    hexchat
+    #hexchat # error: 'hexchat' has been removed due to being archived upstream and relying on gtk2.
     discord discord-ptb
 
     simplex-chat-desktop
@@ -692,7 +695,7 @@
     #vuze
     #torrenttools
 
-    popcorntime                         # An application that streams movies and TV shows from torrents
+    #popcorntime                         # An application that streams movies and TV shows from torrents
 
     #---------------------------------------------------------------
     # File Manager, File viewer/reader
@@ -716,7 +719,7 @@
     gthumb
     eog                           # Gnome image viewer
 
-    hakuneko                            # comic/manga/manhwa downloader/viewer
+    #hakuneko                            # comic/manga/manhwa downloader/viewer # # error: Refusing to evaluate package 'hakuneko-6.1.7'  because it is marked as insecure, it uses Electron 6.1.7 which was EOL.
     #mcomix                             # Comic book reader and image viewer
 
     mc                                  # File Manager and User Shell for the GNU Project
@@ -732,7 +735,7 @@
     #spaceFM
     #xfe
 
-    joshuto    # Ranger-like terminal file manager written in Rust
+    #joshuto    # Ranger-like terminal file manager written in Rust
     lf      # A terminal file manager written in Go and heavily inspired by ranger
 
     vifm-full vimPlugins.vifm-vim
@@ -755,9 +758,9 @@
     android-tools
     #android-studio         # Not all host need this software
 
-    adbfs-rootless          # Mount Android phones on Linux with adb, no root required
+    #adbfs-rootless          # Mount Android phones on Linux with adb, no root required # error: 'adbfs-rootless' has been removed, as it depends on fuse2
     android-file-transfer   # Reliable MTP client with minimalistic UI
-    adb-sync                # a tools to synchonise files between a PC and an Android devices using ADB (Android Debug Bridge)
+    #adb-sync                # a tools to synchonise files between a PC and an Android devices using ADB (Android Debug Bridge) # error: 'adb-sync' has been removed. Use 'better-adb-sync' instead.
     #gnirehtet
 
     abootimg                # a tools to manipulate android boot image
@@ -1520,7 +1523,7 @@
       liberation-sans-narrow            # Liberation Sans Narrow Font Family is a replacement for Arial Narrow
       powerline-fonts
       terminus_font
-      ttf_bitstream_vera
+      #ttf_bitstream_vera
 
       vistafonts                        # Some TrueType fonts from Microsoft Windows Vista (Calibri, Cambria, Candara, Consolas, Constantia, Corbel)
       carlito                           # A sans-serif font, metric-compatible with Microsoft Calibri

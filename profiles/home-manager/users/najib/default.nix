@@ -252,9 +252,11 @@ in
   # Enable home-manager and git
   programs.home-manager.enable = true;
   programs.git.enable = true;
-  programs.git.userName = "Najib Ibrahim";
-  programs.git.userEmail = "mnajib@gmail.com";
-  programs.git.aliases = {
+  #programs.git.userName = "Najib Ibrahim";
+  #programs.git.userEmail = "mnajib@gmail.com";
+  programs.git.settings.user.name = "Najib Ibrahim";
+  programs.git.settings.user.email = "mnajib@gmail.com";
+  programs.git.settings.aliases = {
     co = "checkout";
   };
 

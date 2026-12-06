@@ -2,7 +2,8 @@
 
   programs.zsh = {
     enable = true;
-    dotDir = ".config/zsh";
+    #dotDir = ".config/zsh";
+    #dotDir = "${config.xdg.configHome}/zsh";
     history = {
       save = 10000;
       size = 10000;

@@ -33,7 +33,8 @@
     haskellPackages.xmobar # Status bar
     alacritty             # Terminal emulator
     rofi
-    trayer
+    #trayer #  'trayer' has been removed as it depended on the deprecated GTK2 engine.
+    stalonetray tint2
     pulsemixer
   ];
 }

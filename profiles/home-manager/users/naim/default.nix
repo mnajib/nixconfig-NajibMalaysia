@@ -186,8 +186,12 @@ in
 
   programs.git = {
     enable = true;
-    userName = "${name}";
-    userEmail = "${email}";
+    #userName = "${name}";
+    #userEmail = "${email}";
+    settings = {
+      user.name = "${name}";
+      user.email = "${email}";
+    };
   };
 
   programs.fzf.enable = true;

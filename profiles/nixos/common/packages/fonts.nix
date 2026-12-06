@@ -154,7 +154,7 @@
       liberation-sans-narrow            # Liberation Sans Narrow Font Family is a replacement for Arial Narrow
       powerline-fonts
       terminus_font
-      ttf_bitstream_vera
+      ttf-bitstream-vera # <-- ttf_bitstream_vera has been rename to
 
       #vistafonts                        # Some TrueType fonts from Microsoft Windows Vista (Calibri, Cambria, Candara, Consolas, Constantia, Corbel)
       vista-fonts                        # Some TrueType fonts from Microsoft Windows Vista (Calibri, Cambria, Candara, Consolas, Constantia, Corbel)

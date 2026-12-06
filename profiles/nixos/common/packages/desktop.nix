@@ -12,7 +12,8 @@
     xorg.xhost
 
     # Panels & tray
-    volumeicon pasystray trayer
+    volumeicon pasystray
+    #trayer #  'trayer' has been removed as it depended on the deprecated GTK2 engine.
     haskellPackages.xmobar
 
     # Display tools

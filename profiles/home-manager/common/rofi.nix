@@ -260,7 +260,7 @@ in {
 
     plugins = with pkgs; [
       rofi-file-browser
-      rofi-pass
+      #rofi-pass
       rofi-calc
       rofi-emoji
       rofi-rbw

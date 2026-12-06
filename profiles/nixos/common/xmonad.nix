@@ -39,7 +39,8 @@
     #xmobar
     haskellPackages.xmobar
 
-    trayer
+    #trayer #  'trayer' has been removed as it depended on the deprecated GTK2 engine.
+    stalonetray tint2
     volumeicon
     pasystray # pulseaudio system tray
 

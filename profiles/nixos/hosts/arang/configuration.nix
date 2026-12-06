@@ -228,7 +228,7 @@ in
     mcomix
     mangayomi
     mangareader
-    hakuneko
+    #hakuneko # # error: Refusing to evaluate package 'hakuneko-6.1.7'  because it is marked as insecure, it uses Electron 6.1.7 which was EOL.
     komikku
     ahoviewer
     qcomicbook

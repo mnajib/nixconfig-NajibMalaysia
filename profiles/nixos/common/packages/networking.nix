@@ -15,7 +15,7 @@
     axel
 
     # Streaming
-    popcorntime
+    #popcorntime
 
     # File transfer
     filezilla

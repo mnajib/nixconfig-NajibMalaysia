@@ -179,7 +179,7 @@
 		qtpass
 
 		rofi # Using rofi in xmonad.
-		rofi-pass
+		#rofi-pass
 		rofi-calc
 		rofi-emoji
 
@@ -329,7 +329,10 @@
 		#xkbprint
 		xorg.xev
 		dmenu
-		volumeicon pasystray trayer #phwmon
+		volumeicon pasystray
+                #trayer #  'trayer' has been removed as it depended on the deprecated GTK2 engine.
+                stalonetray tint2
+                #phwmon
 		xlockmore xorg.xhost xclip #i3lock
 		pulsemixer qpaeq pulseeffects-legacy #pulseeffects-pw #pulseeffects pipewire
 		xscreensaver
@@ -354,7 +357,7 @@
 		
 		tdesktop
 		signal-desktop
-		hexchat
+		#hexchat # error: 'hexchat' has been removed due to being archived upstream and relying on gtk2.
 		
 		#---------------------------------------------------------------
 		# File Sharing and Download Manager, File tranfer
@@ -382,7 +385,7 @@
 		sfm # Simple file manager
 		clex
 		ranger # hunter # rox-filer spaceFM # xfe
-		joshuto # Ranger-like terminal file manager written in Rust
+		#joshuto # Ranger-like terminal file manager written in Rust
 		lf # A terminal file manager written in Go and heavily inspired by ranger
 		vifm-full vimPlugins.vifm-vim # vifm
 		#mucommander <-- build failed?
@@ -909,7 +912,7 @@
 			liberation-sans-narrow # Liberation Sans Narrow Font Family is a replacement for Arial Narrow
 			powerline-fonts
 			terminus_font
-			ttf_bitstream_vera
+			#ttf_bitstream_vera
 
 			vistafonts #vistafonts # Some TrueType fonts from Microsoft Windows Vista (Calibri, Cambria, Candara, Consolas, Constantia, Corbel)
 			carlito

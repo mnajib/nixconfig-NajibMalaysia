@@ -318,7 +318,7 @@ in
 
     telegram-desktop
     #kchat # kde app
-    hexchat # IRC client
+    #hexchat # IRC client # error: 'hexchat' has been removed due to being archived upstream and relying on gtk2.
     #fluffychat # matrix client. Marked as insecure package.
     #deltachat-desktop # email-base IM
     simplex-chat-desktop
