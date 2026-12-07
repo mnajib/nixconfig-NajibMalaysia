@@ -25,8 +25,8 @@
 
       # /dev/sda.. --> crypt --> btrfs
       luks.devices."crypt1" = {
-          device = "/dev/disk/by-uuid/c5d49ad4-d678-4b73-906e-9142f70edc6a"; 
-          preLVM = true;
+          device = "/dev/disk/by-uuid/c5d49ad4-d678-4b73-906e-9142f70edc6a";
+          #preLVM = true; # The 'preLVM' no longer has any effect, please remove it.
           #keyFile =
           #allowDiscards =
       };
@@ -34,7 +34,7 @@
       # /dev/sdb.. --> crypt --> btrfs
       luks.devices."crypt2" = {
           device = "/dev/disk/by-uuid/17b47f8c-916a-42b7-bc30-6b8cbe887a83";
-          preLVM = true;
+          #preLVM = true; # The 'preLVM' no longer has any effect, please remove it.
       };
 
       #secrets =

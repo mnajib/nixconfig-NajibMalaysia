@@ -49,7 +49,7 @@
     # Lightweight Web Browser
     firefox
 
-    noctalia-shell   # Complete desktop shell layer (bar, launcher, notifications)
+    noctalia         # Complete desktop shell layer (bar, launcher, notifications)
     pcmanfm-qt       # Graphical file manager
     pavucontrol      # Audio control GUI
     wdisplays        # Display layout tool

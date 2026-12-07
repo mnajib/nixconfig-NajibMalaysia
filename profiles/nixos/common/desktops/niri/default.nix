@@ -8,7 +8,7 @@
     jq
     bash
     waybar
-    noctalia-shell
+    noctalia # 'noctalia-shell' has been removed because it is no longer maintained, consider using 'noctalia' (v5) instead
   ];
 
   # 2. Enable and configure Niri compositor on NixOS

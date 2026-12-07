@@ -107,8 +107,12 @@ in
   programs.home-manager.enable = true;
   programs.git = {
     enable = true;
-    userName = "Juliani Jaffar";
-    userEmail = "juliani.jaffar@gmail.com";
+    #userName = "Juliani Jaffar";
+    #userEmail = "juliani.jaffar@gmail.com";
+    settings = {
+      user.name = "Juliani Jaffar";
+      user.email = "juliani.jaffar@gmail.com";
+    };
   };
 
   programs.fzf.enable = true;

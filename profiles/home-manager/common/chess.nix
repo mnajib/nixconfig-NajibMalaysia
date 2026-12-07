@@ -23,11 +23,11 @@
     cutechess                           # GUI, CLI, and library for playing chess
     uchess                              # play chess against UCI engines in your terminal
     gambit-chess                        # play chess in your terminal
-    arena                               # Chess GUI for analyzing with and playing against various engines
+    #arena                               # Chess GUI for analyzing with and playing against various engines. error: 'arena' has been removed because it relies on gtk2 and appears unmaintained upstream.
     chessx                              # browse and analyse chess games
     chessdb                             # a free chess database
 
-    gshogi                              # a GUI implementation of the Shogi board game (also known as Japanese Chess)
+    #gshogi                              # a GUI implementation of the Shogi board game (also known as Japanese Chess).  error: 'gshogi' has been removed as it is no longer developed upstream.
   ];
 
 }

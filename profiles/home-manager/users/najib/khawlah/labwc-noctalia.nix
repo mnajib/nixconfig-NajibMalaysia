@@ -10,7 +10,7 @@
 {
 
   home.packages = with pkgs; [
-    noctalia-shell   # Complete desktop shell layer (bar, launcher, notifications)
+    noctalia         # Complete desktop shell layer (bar, launcher, notifications)
     pcmanfm-qt       # Graphical file manager
     pavucontrol      # Audio control GUI
     wdisplays        # Display layout tool
@@ -23,7 +23,7 @@
 
   # Autostart Noctalia instead of sfwbar/mako
   xdg.configFile."labwc/autostart".text = ''
-    noctalia-shell &
+    noctalia &
     nm-applet --indicator &
   '';
 

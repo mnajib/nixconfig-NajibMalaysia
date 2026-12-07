@@ -94,6 +94,23 @@ in
     (fromCommon "opengl.nix")
 
     (fromCommon "btrfs.nix")
+
+    # Option 1: Note: If keira is your ThinkPad T61 or T410, tp_smapi is still needed for battery charge thresholds. So use Option 2 or 3 instead.
+    #./disable-tp_smapi.nix
+    #
+    # OR
+    # Option 2: Pin to the LTS kernel.
+    #./pin-to-LTS-kernel.nix
+    # Tested without success
+    #
+    # OR
+    # Option 3:
+    #./override-tp_smapi-module-signing.nix
+    # Tested without success
+    #
+    # OR
+    ./fix-tp_smapi-cer.nix
+
   ];
 
   #
