@@ -205,7 +205,7 @@ in
     mangareader
     #hakuneko # # error: Refusing to evaluate package 'hakuneko-6.1.7'  because it is marked as insecure, it uses Electron 6.1.7 which was EOL.
     komikku
-    ahoviewer
+    #ahoviewer # 'ahoviewer' has been removed as it was unmaintained upstream and the packaged version depended on the deprecated gtk2 via gtkmm2
     qcomicbook
 
     hygg
