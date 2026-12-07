@@ -57,3 +57,12 @@ nh os build . -H sakinah --target-host a@192.168.0.195 -- --override-input my-nv
 #
 #   Look for the lines immediately preceding the Refusing to evaluate package 'electron-41.10.7' error. It will show paths pointing to specific .nix files in your configuration (e.g., inside your home-manager profiles or system modules) where the referencing application is declared.
 #
+
+
+To find What Sets 'services.anbox' on 'nyxora' host
+  rg -n "anbox"
+  rg -n '\.anbox\b' --type nix
+  nix eval .#nixosConfigurations.nyxora.config.services.anbox --show-trace
+  nix eval .#nixosConfigurations.nyxora.config.services.anbox --show-trace 2>&1 | grep -E '(\.nix:|error:|while evaluating|while calling)'
+
+
