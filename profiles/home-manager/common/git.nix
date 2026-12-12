@@ -31,10 +31,11 @@
         # To list all aliases:
         #   git config --get-regexp ^alias\.
         #
-        aliases = {
-            aliases       = "config --get-regexp ^alias\\.";                      # List all aliases (global + local)
-            aliases-user  = "config --global --get-regexp ^alias\\.";             # List only user-level aliases
-            aliases-local = "config --local --get-regexp ^alias\\.";              # List only repo-level aliases
+        #aliases = {
+        alias = {
+            alias       = "config --get-regexp ^alias\\.";                      # List all aliases (global + local)
+            alias-user  = "config --global --get-regexp ^alias\\.";             # List only user-level aliases
+            alias-local = "config --local --get-regexp ^alias\\.";              # List only repo-level aliases
 
             co = "checkout";
             ci = "commit";
