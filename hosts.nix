@@ -78,11 +78,11 @@
       ];
       #pkgsInput = inputs.nixpkgs-unstable; # override
       users = [
-        #"najib"
+        "najib"
         #"julia"
-        #"naqib"
+        "naqib"
         "naim"
-        #"nurnasuha"
+        "nurnasuha"
       ];
     };
 
