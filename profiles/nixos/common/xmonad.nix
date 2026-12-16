@@ -56,6 +56,8 @@
     gxmessage   # use it for display keybinding
 
     wmctrl
+
+    lightdm # To use command 'dm-tool switch-to-greeter' from xmonad
   ];
 
   services.xserver.windowManager = {
