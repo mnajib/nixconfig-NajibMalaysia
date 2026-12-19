@@ -123,9 +123,9 @@ in
   services.xserver.enable = true;
 
   # Enable the GNOME Desktop Environment.
-  services.xserver.displayManager.lightdm.enable = lib.mkForce false;
-  services.xserver.displayManager.sddm.enable = lib.mkForce true;
-  services.xserver.desktopManager.plasma6.enable = lib.mkForce true;
+  services.xserver.displayManager.lightdm.enable = lib.mkForce true; #false;
+  #services.xserver.displayManager.sddm.enable = lib.mkForce true;
+  #services.xserver.desktopManager.plasma6.enable = lib.mkForce true;
   services.displayManager.defaultSession = "none+xmonad";
 
   #services.flatpak.enable = true;
@@ -237,6 +237,7 @@ in
     mosh
     pulseaudioFull
     pulsemixer
+    easyeffects
     mission-center
     ranger
     gnomeExtensions.vitals

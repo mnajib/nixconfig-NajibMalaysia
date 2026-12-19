@@ -247,6 +247,7 @@ in
     mosh
     pulseaudioFull
     pulsemixer
+    easyeffects
     mission-center
     ranger
     gnomeExtensions.vitals
