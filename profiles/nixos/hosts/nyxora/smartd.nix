@@ -54,7 +54,9 @@
         # We combine the flag into the -m directive
         # Format: -m <address> -M <directive>
         # 'noselftest' is technically a modifier for the -m flag in many versions
-        options = "-a -d sat -n standby -m none,noselftest";
+        #options = "-a -d sat -n standby -m none,noselftest";
+        # Allow smartd to survive when this drive is unplugged/absent
+        options = "-n standby,q -a -d sat -d removable -o on -S on -m <nomailer> -M exec /run/current-system/sw/bin/true";
       }
 
     ];
