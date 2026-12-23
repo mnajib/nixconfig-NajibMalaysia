@@ -2629,11 +2629,11 @@
         "nixpkgs": "nixpkgs_11"
       },
       "locked": {
-        "lastModified": 1796010994,
-        "narHash": "sha256-CvCrDrt+ejrulDORYJlrzybKGE6pC3NkZDAGofuRLUk=",
+        "lastModified": 1796030153,
+        "narHash": "sha256-PO2cRIQ5FLrwuna7OtJuOWZZ8SjQQ63EvCDmSF+HqE4=",
         "owner": "mnajib",
         "repo": "waybar-waktusolat",
-        "rev": "595e463cf8a3d07f59485c7071efbaf1eb7fe771",
+        "rev": "0ae6d2e9a931204dd8156582af2faf763fc6567d",
         "type": "github"
       },
       "original": {
